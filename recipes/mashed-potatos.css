@@ -29,4 +29,22 @@ header a{
 }
 header a:hover{
     background-color: #ad260e;
+}  
+main h1{
+    font-size: 50px;
+    text-align: center; 
+    /* elemen h1 bisa diberi properti ini karena wadah h1 bersifat block, 
+    sedangkan teksnya bersifat inline jadi teksnya bisa disetting text-align: center;. 
+    Wadahnya h1 bersifat block karena elemen h1 punya tag pembuka dan tag penutup sebagai pembatas. */
+}
+.menu-photo{
+    display: block;
+    border-radius: 20px;
+    margin: 10px auto 40px;
+    /* Elemen img tidak bersifat block tapi inline. Ia tidak seperti h1, karena ia tidak punya wadah.
+    Tag nya tidak punya pembuka dan penutup, jadi ia tidak punya wadah */
+}
+main li{
+    font-size: 20px;
+    margin-bottom: 5px;
 }
