@@ -41,16 +41,20 @@ header a:hover{
     margin-left: 20px;
 }
 .recipes-list a{
+    display: inline-block;
     text-decoration: none;
     color: white;
     background-color: #dd2f10;
     padding: 5px;
-    border-radius: 20px;
+    border-radius: 10px; 
+    box-shadow: 0 4px 0 0 #41140c
 }
 
 .recipes-list a:hover{
+    box-shadow: none;
     background-color: white;
     color: black;
+   transform: translateY(3px);
 }
 .mashed-potato{
     background-color: #dd2f1042;
